@@ -6,14 +6,4 @@ Thus, it will help faculty, staff and students to create a schedule that can opt
 
 We are working on the Fall semester, 2015 courses schedule of Loyola University Chicago.
 
-# Group members 
-Hattan Baraqan
-Richa Seth
-Muhammad Pirzada
-
-# Project Information: 
-
-# File information:
-
-# Presentation:
 
