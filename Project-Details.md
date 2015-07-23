@@ -22,5 +22,7 @@ There are various clustering algorithms. Though, K-means is the most popular alg
 
 ## References:
 [1] https://en.wikipedia.org/wiki/Cluster_analysis 
+
 [2] https://en.wikipedia.org/wiki/K-means_clustering 
+
 [3] https://rapidminer.com/us/ 
