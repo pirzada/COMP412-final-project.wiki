@@ -1,6 +1,6 @@
-# Welcome to the COMP412 Final Project!
+# Welcome!
 
-We have worked on the final project of the class. 
+We have worked on the datasets by doing clustering and made that data useable for everyone. We have done this for final project of our class COMP 412 at Loyola. 
 
 # Objective:
 
@@ -16,6 +16,6 @@ The data, we have used, is the courses names, professor names, dept names, timin
 
 # Documentation:
 
-A complete project documentation is available on the next page.
+A complete project documentation is available on our next page.
 
 
