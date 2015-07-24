@@ -66,7 +66,7 @@ It is a rapidminer's repository file.
 
 ## Schedule of Classes for Fall 2015.xls
 
-It is our raw material or what we called our dataset, contains all the basic information of Loyola courses and its related information including class timings, dates and campus locations etc.
+It is our raw material in Excel file. It is our dataset file contains all the basic information of Loyola courses and its related information including class timings, dates and campus locations etc.
 
 ## cluster_results.csv file
 
