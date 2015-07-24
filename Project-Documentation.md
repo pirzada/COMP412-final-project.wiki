@@ -41,7 +41,34 @@ Choose a value of k. Select k objects in an arbitrary fashion. Use these as the 
 
 "RapidMiner Studio requires a license for operation. When you open it for the first time, a login screen prompts for your rapidminer.com login credentials. Once logged in, if you have purchased a license, the system installs it based on those credentials. If you have not purchased a license, the system installs a 14-day trial of RapidMiner Studio Professional." [4]
 
-## References:
+# Our Team
+
+We have three team members:
+* Hattan Baraqn
+* Richa Seth
+* Muhammad Pirzada
+
+# Roles
+
+All of us has different roles in this project.
+
+**Hattan:** He was responsible for Rapidminer functions and clustering.
+
+**Richa:** She worked on UI and used java where required.
+
+**Muhammad:** He was working on datasets, rapidminer and project documentation.
+
+# Contact Us
+
+In case, you want to contact with the team members, you are welcome to do so. Here are the email IDs of our team.
+
+hattan@luc.edu
+
+rseth@luc.edu
+
+mpirzada@luc.edu
+
+# References:
 [1] https://en.wikipedia.org/wiki/Cluster_analysis 
 
 [2] https://en.wikipedia.org/wiki/K-means_clustering 
