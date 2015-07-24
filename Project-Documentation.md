@@ -41,6 +41,34 @@ Choose a value of k. Select k objects in an arbitrary fashion. Use these as the 
 
 "RapidMiner Studio requires a license for operation. When you open it for the first time, a login screen prompts for your rapidminer.com login credentials. Once logged in, if you have purchased a license, the system installs it based on those credentials. If you have not purchased a license, the system installs a 14-day trial of RapidMiner Studio Professional." [4]
 
+# File information
+
+The following are the important folder and files information of our project.
+
+## LocusCourseSearch folder
+
+Locus Course Search folder contains our UI pages and it's resources. We have used Java for our UI search and result pages.
+
+## Reading Schedule.rmp
+
+It is a rapidminer file for reading schedule and preparing new datasets.
+
+## Reading Schedule.properties
+
+It is also a rapidminer file in support of the above file.
+
+## schedule-fit.properties
+
+It is a rapidminer's repository file.
+
+## Schedule of Classes for Fall 2015.xls
+
+It is our raw material or what we called our dataset, contains all the basic information of Loyola courses and its related information including class timings, dates and campus locations etc.
+
+## cluster_results.csv file
+
+It is a comma separated file which contains clustered data and our result.
+
 # Our Team
 
 We have three team members:
