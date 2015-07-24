@@ -43,6 +43,20 @@ Choose a value of k. Select k objects in an arbitrary fashion. Use these as the 
 
 "RapidMiner Studio requires a license for operation. When you open it for the first time, a login screen prompts for your rapidminer.com login credentials. Once logged in, if you have purchased a license, the system installs it based on those credentials. If you have not purchased a license, the system installs a 14-day trial of RapidMiner Studio Professional." [4]
 
+# Spring Framework
+
+Spring is a web based java framework. It is open source and distributed for free under Apache License 2.0. It is very popular for its lightweight nature and its Inversion of Control feature. Spring uses MVC architecture and is ideal for web and rest based applications. It is very flexible and provide various way to write your code like using xml based configuration or annotation base or pure java base. It also support aspect oriented programming and various Object Relational model.
+
+## Working in Spring environment
+
+Eclipse provides many plugins to directly setup the spring project. Either one can use the environment provided by eclipse or install spring jars and embed those in the project. Like any other web application it also require a server to host the application and some logger dependencies. 
+
+# Other Open Source software 
+
+Apache tomcat Server 7.0<br>
+Eclipse<br>
+Junit<br>
+Github
 
 # File information
 
@@ -50,7 +64,7 @@ The following are the important folder and files information of our project.
 
 ## LocusCourseSearch folder
 
-Locus Course Search folder contains our UI pages and it's resources. We have used Java for our UI search and result pages.
+Locus Course Search folder contains the java web bases project and UI pages and it's resources. We used java for easy search on the clustered results. Folder also include test class based on junit test framework to test the methods of our application.
 
 ## Reading Schedule.rmp
 
@@ -72,6 +86,20 @@ It is our raw material in Excel file. It is our dataset file contains all the ba
 
 It is a comma separated file which contains clustered data and our result.
 
+#Project Setup Details
+
+Download the project and import it into eclipse
+Resolve all the dependencies and check for class path
+Setup tomcat server and set it as your application server
+Change the path of files used inside the project according to your local path
+Run the server and test it in any browser
+
+#How to Test
+
+Enter URL http://localhost:8080/LocusCourseSearch/search.htm in browser.
+Select the desired class, department and term.
+The next page shows the clustered result and the frequency.
+Clicking on the cluster id the expanded result can be seen for particular classes
 
 # Our Team
 
@@ -87,7 +115,7 @@ All of us has different roles in this project.
 
 **Hattan:** He was responsible for clustering algorithm and building the project processes in Rapidminer.
 
-**Richa:** She worked on UI and used java where required.
+**Richa:** She worked on java based web application and UI pages.
 
 **Muhammad:** He was working on datasets, rapidminer and project documentation.
 
