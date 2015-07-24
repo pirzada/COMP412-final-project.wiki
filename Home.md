@@ -14,6 +14,8 @@ We have worked on the Fall semester, 2015 courses schedule of Loyola University 
 
 The data, we have used, is the courses names, professor names, dept names, timings, etc.
 
+# Documentation:
 
+A complete project documentation is available on the next page.
 
 
