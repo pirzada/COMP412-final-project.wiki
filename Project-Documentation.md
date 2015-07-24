@@ -88,18 +88,18 @@ It is a comma separated file which contains clustered data and our result.
 
 #Project Setup Details
 
-Download the project and import it into eclipse
-Resolve all the dependencies and check for class path
-Setup tomcat server and set it as your application server
-Change the path of files used inside the project according to your local path
-Run the server and test it in any browser
+Download the project and import it into eclipse.<br>
+Resolve all the dependencies and check for class path.<br>
+Setup tomcat server and set it as your application server.<br>
+Change the path of files used inside the project according to your local path.<br>
+Run the server and test it in any browser.<br>
 
-#How to Test
+##How to Test
 
-Enter URL http://localhost:8080/LocusCourseSearch/search.htm in browser.
-Select the desired class, department and term.
-The next page shows the clustered result and the frequency.
-Clicking on the cluster id the expanded result can be seen for particular classes
+Enter URL http://localhost:8080/LocusCourseSearch/search.htm in browser.<br>
+Select the desired class, department and term.<br>
+The next page shows the clustered result and the frequency.<br>
+Clicking on the cluster id the expanded result can be seen for particular classes.<br>
 
 # Our Team
 
