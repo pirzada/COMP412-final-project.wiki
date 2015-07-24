@@ -37,13 +37,17 @@ Choose a value of k. Select k objects in an arbitrary fashion. Use these as the 
 
 "RapidMiner, the open source predictive analytics platform, is disrupting the market by empowering enterprises to include predictive analytics in any business process—closing the loop between insight and action. RapidMiner’s effortless solution makes predictive analytics lightning-fast for today’s modern analysts, radically reducing the time to unearth opportunities and risks. RapidMiner delivers game-changing expertise from the largest worldwide predictive analytics community." [3]
 
+## Working in Rapidminer
 
+"RapidMiner Studio requires a license for operation. When you open it for the first time, a login screen prompts for your rapidminer.com login credentials. Once logged in, if you have purchased a license, the system installs it based on those credentials. If you have not purchased a license, the system installs a 14-day trial of RapidMiner Studio Professional." [4]
 
 ## References:
 [1] https://en.wikipedia.org/wiki/Cluster_analysis 
 
 [2] https://en.wikipedia.org/wiki/K-means_clustering 
 
+[2b] http://docs.rapidminer.com/studio/operators/modeling/clustering/k_means.html 
+
 [3] https://rapidminer.com/us/ 
 
-[2b] http://docs.rapidminer.com/studio/operators/modeling/clustering/k_means.html 
+[4] http://docs.rapidminer.com/studio/installation/ 
