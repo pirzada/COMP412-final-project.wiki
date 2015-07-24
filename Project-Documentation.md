@@ -2,6 +2,7 @@
 
 This project has used K-means clustering on dataset for our results. The K-means clustering was used in Rapidminer Studio. The details are as follows:
 
+
 # Clustering
 
 "Cluster analysis or clustering is the task of grouping a set of objects in such a way that objects in the same group (called a cluster) are more similar (in some sense or another) to each other than to those in other groups (clusters)." [1]
@@ -9,6 +10,7 @@ This project has used K-means clustering on dataset for our results. The K-means
 ## Clustering Algorithms:
 
 There are various clustering algorithms. Though, K-means is the most popular algorithm for clustering.
+
 
 # K-means Clustering:
 
@@ -41,6 +43,7 @@ Choose a value of k. Select k objects in an arbitrary fashion. Use these as the 
 
 "RapidMiner Studio requires a license for operation. When you open it for the first time, a login screen prompts for your rapidminer.com login credentials. Once logged in, if you have purchased a license, the system installs it based on those credentials. If you have not purchased a license, the system installs a 14-day trial of RapidMiner Studio Professional." [4]
 
+
 # File information
 
 The following are the important folder and files information of our project.
@@ -69,12 +72,14 @@ It is our raw material or what we called our dataset, contains all the basic inf
 
 It is a comma separated file which contains clustered data and our result.
 
+
 # Our Team
 
 We have three team members:
 * Hattan Baraqn
 * Richa Seth
 * Muhammad Pirzada
+
 
 # Roles
 
@@ -86,6 +91,7 @@ All of us has different roles in this project.
 
 **Muhammad:** He was working on datasets, rapidminer and project documentation.
 
+
 # Contact Us
 
 In case, you want to contact with the team members, you are welcome to do so. Here are the email IDs of our team.
@@ -95,6 +101,7 @@ hattan@luc.edu
 rseth@luc.edu
 
 mpirzada@luc.edu
+
 
 # References:
 [1] https://en.wikipedia.org/wiki/Cluster_analysis 
