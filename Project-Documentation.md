@@ -85,7 +85,7 @@ We have three team members:
 
 All of us has different roles in this project.
 
-**Hattan:** He was responsible for Rapidminer functions and clustering.
+**Hattan:** He was responsible for clustering algorithm and building the project processes in Rapidminer.
 
 **Richa:** She worked on UI and used java where required.
 
@@ -96,7 +96,7 @@ All of us has different roles in this project.
 
 In case, you want to contact with the team members, you are welcome to do so. Here are the email IDs of our team.
 
-hattan@luc.edu
+hbaraqan@luc.edu
 
 rseth@luc.edu
 
