@@ -1,4 +1,4 @@
-# Project Details
+# Project Documentation:
 
 This project has used K-means clustering on dataset for our results. The K-means clustering was used in Rapidminer Studio. The details are as follows:
 
