@@ -16,11 +16,11 @@ There are various clustering algorithms. Though, K-means is the most popular alg
 
 ## Synopsis
 
-This operator performs clustering using the k-means algorithm. Clustering is concerned with grouping objects together that are similar to each other and dissimilar to the objects belonging to other clusters. Clustering is a technique for extracting information from unlabelled data. k-means clustering is an exclusive clustering algorithm i.e. each object is assigned to precisely one of a set of clusters.
+"This operator performs clustering using the k-means algorithm. Clustering is concerned with grouping objects together that are similar to each other and dissimilar to the objects belonging to other clusters. Clustering is a technique for extracting information from unlabelled data. k-means clustering is an exclusive clustering algorithm i.e. each object is assigned to precisely one of a set of clusters." [2b]
 
 ## Description
 
-This operator performs clustering using the k-means algorithm. k-means clustering is an exclusive clustering algorithm i.e. each object is assigned to precisely one of a set of clusters. Objects in one cluster are similar to each other. The similarity between objects is based on a measure of the distance between them.
+"This operator performs clustering using the k-means algorithm. k-means clustering is an exclusive clustering algorithm i.e. each object is assigned to precisely one of a set of clusters. Objects in one cluster are similar to each other. The similarity between objects is based on a measure of the distance between them.
 
 Clustering is concerned with grouping together objects that are similar to each other and dissimilar to the objects belonging to other clusters. Clustering is a technique for extracting information from unlabeled data. Clustering can be very useful in many different scenarios e.g. in a marketing application we may be interested in finding clusters of customers with similar buying behavior.
 
@@ -30,7 +30,7 @@ For this method of clustering we start by deciding how many clusters we would li
 
 We next select k points. These are treated as the centroids of k clusters, or to be more precise as the centroids of k potential clusters, which at present have no members. We can select these points in any way we wish, but the method may work better if we pick k initial points that are fairly far apart.We now assign each of the points one by one to the cluster which has the nearest centroid. When all the objects have been assigned we will have k clusters based on the original k centroids but the centroids will no longer be the true centroids of the clusters. Next we recalculate the centroids of the clusters, and then repeat the previous steps, assigning each object to the cluster with the nearest centroid etc. The entire algorithm can be summarized as
 
-Choose a value of k. Select k objects in an arbitrary fashion. Use these as the initial set of k centroids. Assign each of the objects to the cluster for which it is nearest to the centroid. Recalculate the centroids of the k clusters. Repeat steps 3 and 4 until the centroids no longer move. [2b]
+Choose a value of k. Select k objects in an arbitrary fashion. Use these as the initial set of k centroids. Assign each of the objects to the cluster for which it is nearest to the centroid. Recalculate the centroids of the k clusters. Repeat steps 3 and 4 until the centroids no longer move." [2b]
 
 
 # Rapidminer:
