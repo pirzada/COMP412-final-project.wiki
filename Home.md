@@ -12,6 +12,8 @@ Thus, it will help faculty, staff and students to create a schedule that can opt
 
 We have worked on the Fall semester, 2015 courses schedule of Loyola University Chicago.
 
+The data, we have used, is the courses names, professor names, dept names, timings, etc.
+
 
 
 
