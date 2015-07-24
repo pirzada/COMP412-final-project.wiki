@@ -1,10 +1,10 @@
 # Welcome!
 
-We have worked on the datasets by doing clustering and made that data useable for everyone. We have done this for final project of our class COMP 412 at Loyola. 
+We have worked on the dataset by making clustering groups and made that information usable for everyone. We have done this for the final project of summer class COMP 412 at Loyola University Chicago. 
 
 # Objective:
 
-Our group idea is to find out the data after clustering Loyola courses, available within certain hours.
+Our group's idea is to find out information after clustering Loyola courses, available within certain hours.
 
 Thus, it will help faculty, staff and students to create a schedule that can optimize their available timings.
 
